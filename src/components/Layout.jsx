@@ -62,6 +62,7 @@ function Layout({ children }) {
     { label: "Resume Analysis", path: "/resume", icon: "📄" },
     { label: "AI Roadmap", path: "/roadmap", icon: "🗺️" },
     { label: "Daily Tasks", path: "/daily-task", icon: "📝" },
+    { label: "AI Chat", path: "/chat", icon: "💬" },
     { label: "Mock Interview", path: "/interview", icon: "🎙️" },
     { label: "Interview History", path: "/interview-history", icon: "🕰️" },
     { label: "Analytics", path: "/analytics", icon: "📈" },
